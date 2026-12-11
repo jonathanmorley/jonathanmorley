@@ -13,7 +13,7 @@ importers:
         version: 22.0.1
       json2md:
         specifier: ^2.0.1
-        version: 2.0.4
+        version: 2.1.0
     devDependencies:
       '@types/json2md':
         specifier: 1.5.4
@@ -101,8 +101,8 @@ packages:
   json-with-bigint@3.5.13:
     resolution: {integrity: sha512-kNq8c0VHwiWTX8JjrEWtav+XbzVp4Du/Oiv5gYoz43fU9f42FNi8JXpNnqC+FHfu54VSxsfrJ+1ObKcQ2r5DGQ==}
 
-  json2md@2.0.4:
-    resolution: {integrity: sha512-z5q2X8hq4s2uP9hZUYXqq5EfIF9Zn9Wi0NzopMs88FZZTQQLyJqlHeGbzlCANLW8agQG6V7iGoqaDXMWMXOBFg==}
+  json2md@2.1.0:
+    resolution: {integrity: sha512-U7IhIeUvY6j1G6dnWRbaHBpKaLiN4SeBXfvutZP7svFufOKYaZ6WPncVHcAItGeTyzSCaXbVEkTfVi4efhUB2w==}
 
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
@@ -195,7 +195,7 @@ snapshots:
 
   json-with-bigint@3.5.13: {}
 
-  json2md@2.0.4:
+  json2md@2.1.0:
     dependencies:
       indento: 1.1.15
 
