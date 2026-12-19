@@ -6,8 +6,8 @@
 | Repository | Check | Status | Conclusion |
 | ---------- | ----- | ------ | ---------- |
 | [jonathanmorley/cozyla-bridge](https://github.com/jonathanmorley/cozyla-bridge) | [build (macos-latest, cozyla-bridge-darwin-arm64)](https://github.com/jonathanmorley/cozyla-bridge/actions/runs/47389063715/job/145237194001) | completed | ❌ cancelled |
-| [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [apply](https://github.com/jonathanmorley/github-config/actions/runs/50134582605/job/154592617079) | completed | ❌ skipped |
-| [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [plan](https://github.com/jonathanmorley/github-config/actions/runs/50134582605/job/154590586522) | completed | ❌ failure |
+| [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [apply](https://github.com/jonathanmorley/github-config/actions/runs/50406383641/job/155523041256) | completed | ❌ skipped |
+| [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [plan](https://github.com/jonathanmorley/github-config/actions/runs/50406383641/job/155521606045) | completed | ❌ failure |
 | [jonathanmorley/nixpkgs](https://github.com/jonathanmorley/nixpkgs) | [nix](https://github.com/jonathanmorley/nixpkgs/actions/runs/49632185220/job/152855998023) | completed | ❌ cancelled |
 | [jonathanmorley/oktaws](https://github.com/jonathanmorley/oktaws) | [Dependabot](https://github.com/jonathanmorley/oktaws/actions/runs/41357605353/job/125000928335) | completed | ❌ failure |
 | [jonathanmorley/oktaws](https://github.com/jonathanmorley/oktaws) | [Dependabot](https://github.com/jonathanmorley/oktaws/actions/runs/41357581061/job/125000855654) | completed | ❌ failure |
