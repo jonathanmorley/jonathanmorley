@@ -98,8 +98,8 @@ packages:
   indento@1.1.15:
     resolution: {integrity: sha512-D4YuxQqdGbCUU3lrHAEHKa+NoesPDTQpMyMpxgiK0U0U0GBPqBo92wc+6ckBNkGC0LQlVKlbhoOOziQWRh1Vbg==}
 
-  json-with-bigint@3.5.13:
-    resolution: {integrity: sha512-kNq8c0VHwiWTX8JjrEWtav+XbzVp4Du/Oiv5gYoz43fU9f42FNi8JXpNnqC+FHfu54VSxsfrJ+1ObKcQ2r5DGQ==}
+  json-with-bigint@3.5.14:
+    resolution: {integrity: sha512-YHTBLquz1HDrXAtwArbu3f7WYHrjFfvOzGUppIyOEBIK1hwku+GrCIqHMY42KYZhaJefCPvmSSRLG13/544V/w==}
 
   json2md@2.1.0:
     resolution: {integrity: sha512-U7IhIeUvY6j1G6dnWRbaHBpKaLiN4SeBXfvutZP7svFufOKYaZ6WPncVHcAItGeTyzSCaXbVEkTfVi4efhUB2w==}
@@ -163,7 +163,7 @@ snapshots:
       '@octokit/request-error': 7.1.2
       '@octokit/types': 18.0.0
       content-type: 3.1.1
-      json-with-bigint: 3.5.13
+      json-with-bigint: 3.5.14
       universal-user-agent: 7.0.3
 
   '@octokit/rest@22.0.1':
@@ -193,7 +193,7 @@ snapshots:
 
   indento@1.1.15: {}
 
-  json-with-bigint@3.5.13: {}
+  json-with-bigint@3.5.14: {}
 
   json2md@2.1.0:
     dependencies:
