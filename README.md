@@ -5,7 +5,6 @@
 <!-- checks-start -->
 | Repository | Check | Status | Conclusion |
 | ---------- | ----- | ------ | ---------- |
-| [jonathanmorley/cozyla-bridge](https://github.com/jonathanmorley/cozyla-bridge) | [build (macos-latest, cozyla-bridge-darwin-arm64)](https://github.com/jonathanmorley/cozyla-bridge/actions/runs/47389063715/job/145237194001) | completed | ❌ cancelled |
 | [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [apply](https://github.com/jonathanmorley/github-config/actions/runs/50406383641/job/155523041256) | completed | ❌ skipped |
 | [jonathanmorley/github-config](https://github.com/jonathanmorley/github-config) | [plan](https://github.com/jonathanmorley/github-config/actions/runs/50406383641/job/155521606045) | completed | ❌ failure |
 | [jonathanmorley/nixpkgs](https://github.com/jonathanmorley/nixpkgs) | [nix](https://github.com/jonathanmorley/nixpkgs/actions/runs/50555824100/job/155994892700) | completed | ❌ skipped |
